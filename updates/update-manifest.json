@@ -1,26 +1,27 @@
 {
   "product": "SeniorManagement",
-  "version": "3.2.4",
+  "version": "3.2.5",
   "date": "2026-12-01",
   "channel": "stable",
   "minSupported": "3.0.0",
   "notes": [
-    "تأمين واجهة ترخيص التفعيل خلف تسجيل الدخول",
-    "ترقية تلقائية لكلمات المرور المخزّنة بصيغة SHA-256 القديمة إلى bcrypt",
-    "إزالة تبعية cors غير المستخدمة ومزامنة package-lock"
+    "تسجيل الدخول عبر كوكي httpOnly وSameSite=Strict حتى لا يُخزَّن رمز الجلسة في المتصفح",
+    "توافق كامل مع العملاء الأقدم عبر ترويسة Authorization",
+    "إضافة حزمة اختبارات API أوتوماتيكية npm run test:api",
+    "رفع body-parser لإغلاق ثغرة حرمان من الخدمة"
   ],
-  "package": "senior-pro-3.2.4.zip",
-  "sha256": "fd91ff9270945c4373d07b12fc50aae38b023b25263811bc15e6c30064e08ea2",
-  "size": 2167664,
+  "package": "senior-pro-3.2.5.zip",
+  "sha256": "46237afe88271bba6a354f5b9c3addd149ae9cf722dc719f530143855b68f500",
+  "size": 2173511,
   "files": {
-    "package.json": "d0e43a353f35d7666fd48f1f81ec022537afee1ca18617347fdd5784ca881d38",
-    "server.js": "9d7df75fd94be5f4f729690d94fde8e64eaaa37d648378e88e0a1c8075f1b3cf",
+    "package.json": "9a9ce37f7299e29b03a0787235d605b662a89887b5195b72cb65578fd15aab35",
+    "server.js": "e6118118dc30c38265242c3d25b4ba7784bd6a6809bc2f93d5cb2fccb99639bc",
     "seed.js": "5c3122f6b733ec63017410ac34201db8f5f1cc6e75bfe2391df5f07a4b7dd59f",
     "index.html": "c2b753c7bfae99719b80df38fe4819bcfb7d78269c14d5feff3eecad00ca52b4",
-    "login.html": "8331d7b1b2cd087780e8c9fd00f3592a5850c1c0c540160244c0e57377f57039",
+    "login.html": "af370ce3c6dd85530488aeba2d499257e24d0460e66fbaddd200e2867d3d5824",
     "senior-pro-logo.html": "33af07cbc9d7df16848549321f9069f4c0299d43107d5d374ec9f4cc164002df",
     "update-config.json": "22c307290624e8f5271d79d674c37d6b16221cd2d531337f9d9c8aa41598e5c5",
-    "README.md": "5a36abec2494d9e77b527d5193118947eeaff7beb18a8f869f84015699cb3263",
+    "README.md": "de52c89c539ef19ad85c591db8e51cf1f73080239954c03be5e6042a66813b60",
     "desktop-launcher.js": "a09f12cdd98bfc0ec8e1041d0b85fa2055a57ae76d58fa9e083018e3b7cde4e0",
     "run-silent.vbs": "cb78342ae497867a31bf844205de06e9a7b4549a62e121d9210a3ef950e8d8bc",
     "js/app.js": "353af23f7e11396e724548597a7e8532151d0cbda65e2ab2422464cdc711ef55",
@@ -63,7 +64,8 @@
     "scripts/make-ico.js": "7ffd642b1a1defeefa90309950fb71ac00fca40c926c49c73e4a438b188a7820",
     "scripts/publish.js": "9fba27070e6551c6d1cfcd2f02fff3ded8ae17e422608a0aac30c5d28e378ccb",
     "scripts/release.js": "c9ee1526aa1e91ffe80888db3d644d5b3596f4b40d07ec3ea24f245187df5f3f",
+    "scripts/test-api.js": "32d54b154636e6e0850627dc1c86911e6191bda8790bd058138904a721584eee",
     "scripts/test-updater.js": "6e0013a1e661803b2e9faa835a1ced3bcf30db87598cd1f6bd51836c9638b13e"
   },
-  "signature": "Ib56FoVys0Ffp+iovEa36wltcLl/cBfxmAEhuMVlbZcjoHIcqFOx0KEgz1EZehG+ABlNtvOzsnp+HmYlIobMCA=="
+  "signature": "wlg8sASoMRZUOPsp2erPR+I0AnwdkSMoH9HDueJbXYGIDyDwrX1Z/1qF575ZRcgKXhcbOP1PPDKDAHqWp7BhCA=="
 }
