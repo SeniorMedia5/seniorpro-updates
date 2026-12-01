@@ -1,20 +1,20 @@
 {
   "product": "SeniorManagement",
-  "version": "3.2.3",
-  "date": "2026-11-16",
+  "version": "3.2.4",
+  "date": "2026-12-01",
   "channel": "stable",
   "minSupported": "3.0.0",
   "notes": [
-    "الفترة التجريبية 14 يوم",
-    "حقل اسم العميل في التفعيل",
-    "نظام شيت التراخيص: بصمة كل عميل تصل للمالك تلقائياً والتفعيل/الإيقاف عن بعد من الشيت"
+    "تأمين واجهة ترخيص التفعيل خلف تسجيل الدخول",
+    "ترقية تلقائية لكلمات المرور المخزّنة بصيغة SHA-256 القديمة إلى bcrypt",
+    "إزالة تبعية cors غير المستخدمة ومزامنة package-lock"
   ],
-  "package": "senior-pro-3.2.3.zip",
-  "sha256": "c31816a02e0c884f0c9aa23f13248403790b1c715b1b2516f583113fa0e747dc",
-  "size": 2167167,
+  "package": "senior-pro-3.2.4.zip",
+  "sha256": "fd91ff9270945c4373d07b12fc50aae38b023b25263811bc15e6c30064e08ea2",
+  "size": 2167664,
   "files": {
-    "package.json": "b512b2feec749ff65ba1d3980f8132575605829e17e4ebd7b72adcb8a1e45f8a",
-    "server.js": "a66d21e6f69b5b7bad91d671b9471bed21d0536188cdf96d11fdc3bdc2a7b837",
+    "package.json": "d0e43a353f35d7666fd48f1f81ec022537afee1ca18617347fdd5784ca881d38",
+    "server.js": "9d7df75fd94be5f4f729690d94fde8e64eaaa37d648378e88e0a1c8075f1b3cf",
     "seed.js": "5c3122f6b733ec63017410ac34201db8f5f1cc6e75bfe2391df5f07a4b7dd59f",
     "index.html": "c2b753c7bfae99719b80df38fe4819bcfb7d78269c14d5feff3eecad00ca52b4",
     "login.html": "8331d7b1b2cd087780e8c9fd00f3592a5850c1c0c540160244c0e57377f57039",
@@ -65,5 +65,5 @@
     "scripts/release.js": "c9ee1526aa1e91ffe80888db3d644d5b3596f4b40d07ec3ea24f245187df5f3f",
     "scripts/test-updater.js": "6e0013a1e661803b2e9faa835a1ced3bcf30db87598cd1f6bd51836c9638b13e"
   },
-  "signature": "rqTP09y/LjOwX+tONe/2oBCMu6kXIdGsfEdVIEszYCyeiJT8A3KLXBRbq6touhyeclhkSDisuEEBBrM6GLTMDw=="
+  "signature": "Ib56FoVys0Ffp+iovEa36wltcLl/cBfxmAEhuMVlbZcjoHIcqFOx0KEgz1EZehG+ABlNtvOzsnp+HmYlIobMCA=="
 }
