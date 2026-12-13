@@ -8,8 +8,8 @@
     "زر طباعة باركود لكل منتج في المخزون، وزر طباعة باركود أصناف فواتير الشراء (ملصق لكل قطعة حسب الكمية في الفاتورة)"
   ],
   "package": "senior-pro-3.2.9.zip",
-  "sha256": "72b35eae0a120fa550333f8412ea4f0b7a535ca7fc93db00158d5fde3f4b31a4",
-  "size": 2201295,
+  "sha256": "1863d451c526b2f430ff77d3ca9b035460916e947b5bc9ade2c6d2debdef1d88",
+  "size": 2201490,
   "files": {
     "package.json": "83ea9cd9855d2fae14617e4cd12e99937b00c3f72fa665eb62a916a14bd518f3",
     "server.js": "61930d0cccfd311bd399b0db9670aaff18fa0e2528ce6e6125c2b2efbc8d84f6",
@@ -18,7 +18,7 @@
     "login.html": "a093abadd7d948e269989538bbc365c28300727544aa8844f0aeb7a10f71c1f1",
     "senior-pro-logo.html": "7a50d4fa1b5fc471cc054584160f94235105658ec43d8cdbb6dca3cebf249655",
     "update-config.json": "22c307290624e8f5271d79d674c37d6b16221cd2d531337f9d9c8aa41598e5c5",
-    "README.md": "b82cc42169fb9e8ad01ae03789bb52e23bf5171900461f5b7baae9f2f74324ab",
+    "README.md": "30d416009611d51234f8834f2ee7a6b234e68dcd23a38a517b64159ffc317e15",
     "desktop-launcher.js": "a09f12cdd98bfc0ec8e1041d0b85fa2055a57ae76d58fa9e083018e3b7cde4e0",
     "run-silent.vbs": "cb78342ae497867a31bf844205de06e9a7b4549a62e121d9210a3ef950e8d8bc",
     "js/app-actions.js": "ddb0bf09126a5333d38de0bb4cfef4ec09d77ade0b4cfd4b88bc18884d02f8b3",
@@ -76,5 +76,5 @@
     "scripts/test-dates.js": "30f61680bb88b814520f97a5d7db9e0c759eeefd6a3f2c35620d02072f72ddd0",
     "scripts/test-updater.js": "6e0013a1e661803b2e9faa835a1ced3bcf30db87598cd1f6bd51836c9638b13e"
   },
-  "signature": "XdYo4soM8Lp9188baSpihS/WhSLpYnZ0e6ONrAc1mCwDbNLhvBuqF7AOPcYNUuMWAFbqXGw5PJJqVcch9crcAA=="
+  "signature": "pQy56Apa4NygqqLlTQfGvV49swnsb1tdmnbrlmlrj9z0d2+sYORmt7cYYzrMD1JhAVxQuDjYz03nZi60H9n+Bw=="
 }
