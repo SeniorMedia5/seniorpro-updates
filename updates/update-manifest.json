@@ -1,34 +1,32 @@
 {
   "product": "SeniorManagement",
-  "version": "3.2.15",
-  "date": "2026-12-22",
+  "version": "3.2.16",
+  "date": "2026-12-23",
   "channel": "stable",
   "minSupported": "3.0.0",
   "notes": [
-    "اكتشاف تلقائي للخادم على الشبكة المحلية عند تغيّر IP",
-    "إرسال الفاتورة كصورة واتساب من التطبيق",
-    "واجهة موبايل قابلة للتثبيت",
-    "سنة حقوق النشر تلقائية"
+    "رسالة أسفل الفاتورة قابلة للتعديل من الإعدادات وتُطبَّق على الفواتير وصورة واتساب وإيصال الاستلام",
+    "التفعيل يشترط اتصالاً فعلياً بالإنترنت"
   ],
-  "package": "senior-pro-3.2.15.zip",
-  "sha256": "09fb7cec3060fa359b7387024293e76eb24b6abd496c4f8c2cf288e21caeecb9",
-  "size": 6247880,
+  "package": "senior-pro-3.2.16.zip",
+  "sha256": "288307da9b5fcc53ede76fb6d8e11cc0be169f88f88f8771de2051eb0119f2ca",
+  "size": 6248711,
   "files": {
-    "package.json": "41574fc78b6dbe61f491399b359f06efb06ffb9742bfdb852ce5de4b06446c8b",
-    "server.js": "8af7ab08e6c8f8e508f0b365b3264cf4a598230709e2b576d74793332eec5240",
+    "package.json": "1c22b8a79b51c747deda2580a52f50183eca8f82550c70f0538215584c8427d6",
+    "server.js": "acde758ed7fcc3d9fd5235f4231bce1fc7a92e9e090e2a274cbdb4fbc7ec8536",
     "seed.js": "6733dd2f7de47b7abdd9a68558f8651319035a28b9260d349addec00946723e2",
-    "index.html": "d3b69bdffe2b5e9748d66ca6ce6fb61e33d702208058a080d4d4f80fd162a8ac",
+    "index.html": "29ce9ae653778ea14c1c6e709be1928440051b5bdf0d0c408ec307d0328c3adc",
     "login.html": "dbfa0db3a4ac9388cc45e456a63dcae852d12eaa035d250a70a18b2b1b9f9be7",
     "senior-pro-logo.html": "7a50d4fa1b5fc471cc054584160f94235105658ec43d8cdbb6dca3cebf249655",
     "update-config.json": "22c307290624e8f5271d79d674c37d6b16221cd2d531337f9d9c8aa41598e5c5",
-    "README.md": "678784af6e7d2b8c830428665cdde3ce5f98aeef9e069a4e1a073db7eddba3a3",
+    "README.md": "899eee133ad35202bce232080bda00985a4e1d2e30b98251d20dde13c5f71d7d",
     "desktop-launcher.js": "a09f12cdd98bfc0ec8e1041d0b85fa2055a57ae76d58fa9e083018e3b7cde4e0",
     "run-silent.vbs": "cb78342ae497867a31bf844205de06e9a7b4549a62e121d9210a3ef950e8d8bc",
     "manifest.webmanifest": "ab5a872add1945238e46f6a513363bc4c063f698a510a2bc1dd582c8446b6d26",
-    "js/app-actions.js": "0c2835779e3dba1357b5d12ab44eaf26c2da457ce21de33faa8b1386cf6dc676",
+    "js/app-actions.js": "173d0d3d484250ee9050e063f098f0e2e093c55baf13f2efd4845c5fc75de573",
     "js/app-boot.js": "36cd1817e0b24bb2627c8282eb250abf121df2beda80cbf8240d9b5f6257f96c",
     "js/app-core.js": "c63b8f076e8bdb5274aa4b621444a8d78761253de099421b1b4b57da78ec7f63",
-    "js/app-modals.js": "35728e5663368d93c6076537b4a2b8e860af13537ce51f10698e4198360c0cdb",
+    "js/app-modals.js": "a30e482ab299fcb47c02c22a86489a4219e231609b92a854a0998d528d77a545",
     "js/app-views.js": "2a1db89e8a51acc164152f530f39e14a50e401261ffd61e723dc54631037b643",
     "js/dates.js": "1609e27f59ba414e7ebe7d2eaa08146cf65e65d9ea403add6784f700f7371067",
     "js/login.js": "26bfca07f84e2041749c4def3d8da53646113d4862cee1c0aab749118c86f3e2",
@@ -94,5 +92,5 @@
     "scripts/test-dates.js": "30f61680bb88b814520f97a5d7db9e0c759eeefd6a3f2c35620d02072f72ddd0",
     "scripts/test-updater.js": "87c0f9d75f77a1d31902020c6ebdf6d716af68af7fd9fb4b75c7ffaab1e57402"
   },
-  "signature": "zpSVnG+QvjRnomr0IcEcdHmHQQ6A5n4BeHt6Y7GNdHfjmVK4MeZgOTxPxO+5xrjB8jEsIE7wSTQ0Hl31my5QAw=="
+  "signature": "A6kEnlsIehwhgxp+hJ94UCrerbl52NzPuNMGowgS4vPR3K74x6LlvA7lI+x/tJvfK91K/GydQA3s0bs+tMWDDw=="
 }
